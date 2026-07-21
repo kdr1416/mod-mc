@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "automation_mod",
+	"version": "${version}",
+	"name": "Automation Mod",
+	"description": "Client-side automation sequence mod - Tự động hóa chuỗi hành động với GUI trực quan.",
+	"authors": [
+		"AutomationMod Team"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/automation_mod/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.automationmod.AutomationMod"
+		],
+		"client": [
+			"com.automationmod.client.AutomationModClient"
+		]
+	},
+	"mixins": [
+		"automation_mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.0",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
